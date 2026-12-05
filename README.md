@@ -16,13 +16,12 @@ For ease of maintenance, it would be nice to separate different aspects of the p
 With this in mind, the main directories would be : 
 
 - data/ : data sets used, format to be determined.
-- graphs/ : generated graphs by the code
-- presentation/ : slides and everything else needed for the presentation
-- report/ : same as presentation/ but for the report
+- presentation/ : slides and everything else used for the presentation
+- report_data/ : generated elements by the code
 - src/ : code used in the project 
 
-## Data sets sources  
--  https://www.openml.org/search?type=data&sort=runs&id=24&status=active
+## Dataset sources  
+- https://archive.ics.uci.edu/dataset/848/secondary+mushroom+dataset
 
 ## How to run
 
